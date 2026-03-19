@@ -1,0 +1,32 @@
+{
+  "name": "gcli",
+  "version": "1.0.0",
+  "description": "GraphQL-to-CLI utility (MVP)",
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js"
+  },
+  "bin": {
+    "gcli": "dist/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jackrescuer-gif/gcli.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jackrescuer-gif/gcli/issues"
+  },
+  "homepage": "https://github.com/jackrescuer-gif/gcli#readme",
+  "dependencies": {
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}
